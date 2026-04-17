@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href='https://fonts.googleapis.com/css?family=Spartan' rel='stylesheet'>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <title>Valentine's Perfumery</title>
+    </head>
+    <body id="PageOfSign">
+        <section id="backgroudS"></section>
+        <section id="backgroudTransparent">
+            <div class="snowy-effects"></div>
+        </section>
+        <div id="signBox">
+            <img src="img/logo/logoSign.png" id="logoSign">
+            <!--<p class ="signHead">Sign in</p>-->
+            <p class="textInputSign">Username</p>
+            <div class="inputSignBox">
+                <input type="text" placeholder="Username" class="signInput">
+                <i class="fa-regular fa-user"></i>
+            </div>
+            <p class="textInputSign">Password</p>
+            <div class="inputSignBox">
+                <input type="password" placeholder="Password" class="signInput" id="passwordI">
+                <i class="fa-regular fa-eye" id="togglePassword"></i>
+            </div>
+            <div class="textBoxSign">
+                <input type="checkbox" id="isKeep"> 
+                <p id="KeepLogin">Keep login</p>
+                <p id="forgotPass">Forgot Password?</p>
+            </div><br>
+            <a href="Valentine_Project1.html" id="linkToMain"><button class="signButton">Sign in</button></a>
+        </div>
+        <div class="audio-box">
+            <audio id="audioSign" autoplay loop src="sound/sign-rose.mp3" type="audio/mp3"></audio>
+        </div>
+        <script src="script.js"></script>
+        <script src="https://kit.fontawesome.com/3a70579c3a.js" crossorigin="anonymous"></script>
+    </body>
+</html>
